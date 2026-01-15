@@ -1,0 +1,7 @@
+.input-checkbox {
+  @apply inline-flex items-center gap-2 text-[11px] text-[#444444];
+}
+
+.input-checkbox input {
+  @apply h-3.5 w-3.5 rounded-[4px] border border-[#d0d0d0] text-[#111111];
+}

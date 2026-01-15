@@ -1,0 +1,7 @@
+.btn-primary {
+  @apply px-md py-sm bg-primary text-white rounded-md transition hover:bg-secondary;
+}
+
+.btn-secondary {
+  @apply px-md py-sm bg-secondary text-white rounded-md transition hover:bg-primary;
+}
